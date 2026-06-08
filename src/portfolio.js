@@ -49,13 +49,22 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "I build scalable Java full-stack applications and cloud-native solutions.",
+  subTitle:
+    "I build scalable Java full-stack applications and cloud-native solutions.",
   skills: [
     emoji("⚡ Build reliable backend services with Java and Spring Boot"),
-    emoji("⚡ Create responsive front-end applications using Angular and React.js"),
-    emoji("⚡ Design RESTful APIs, SQL databases, and cloud deployments with AWS/GCP"),
-    emoji("⚡ Automate workflows with Docker, Kubernetes, Jenkins, and CI/CD practices"),
-    emoji("⚡ Apply machine learning concepts and data structures for intelligent solutions")
+    emoji(
+      "⚡ Create responsive front-end applications using Angular and React.js"
+    ),
+    emoji(
+      "⚡ Design RESTful APIs, SQL databases, and cloud deployments with AWS/GCP"
+    ),
+    emoji(
+      "⚡ Automate workflows with Docker, Kubernetes, Jenkins, and CI/CD practices"
+    ),
+    emoji(
+      "⚡ Apply machine learning concepts and data structures for intelligent solutions"
+    )
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -199,12 +208,14 @@ const openSource = {
 
 const bigProjects = {
   title: "Projects",
-  subtitle: "A selection of projects demonstrating full-stack development, cloud deployment, and machine learning integration.",
+  subtitle:
+    "A selection of projects demonstrating full-stack development, cloud deployment, and machine learning integration.",
   projects: [
     {
       image: require("./assets/images/saayaHealthLogo.webp"),
       projectName: "Power Manager Telemetry",
-      projectDesc: "Developed a predictive maintenance model using machine learning to analyze telemetry data from Intel Power Gadget and psutil.",
+      projectDesc:
+        "Developed a predictive maintenance model using machine learning to analyze telemetry data from Intel Power Gadget and psutil.",
       footerLink: [
         {
           name: "View Project",
@@ -215,7 +226,8 @@ const bigProjects = {
     {
       image: require("./assets/images/nextuLogo.webp"),
       projectName: "Skill Builder Platform",
-      projectDesc: "Built a mentor-mentee session booking platform using Spring Boot backend and Angular frontend with dynamic UI and CRUD operations.",
+      projectDesc:
+        "Built a mentor-mentee session booking platform using Spring Boot backend and Angular frontend with dynamic UI and CRUD operations.",
       footerLink: [
         {
           name: "View Project",
@@ -283,7 +295,8 @@ const talkSection = {
 
 const podcastSection = {
   title: emoji("Podcast 🎙️"),
-  subtitle: "I currently do not have a podcast, but I am open to sharing knowledge in the future.",
+  subtitle:
+    "I currently do not have a podcast, but I am open to sharing knowledge in the future.",
 
   // Please Provide with Your Podcast embeded Link
   podcast: [],
